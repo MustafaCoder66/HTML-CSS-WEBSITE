@@ -1,0 +1,669 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.904);
+    width: 100%;
+    height: 50px;
+    /* display: inline; */
+}
+.nav-main{
+    background-color: rgba(0, 0, 0, 0.904);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+.nav-001{
+    padding: 0px 17px;
+    /* font-size: 1.1rem; */
+    cursor: pointer;
+    color: #bbb5b5;
+
+}
+.nav-002{
+    padding: 0px 17px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: #bbb5b5;
+}
+.main-content-001{
+    background-color: #0e0e0f;
+    width: 100%;
+    height: 1250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-001{
+    background-image: url(hero__x15fcac9fw2q_large.png);
+    display: cover;
+    width: 678px;
+    height: 660px;
+    margin-top: -50%;
+}
+h2{
+    color: white;
+    margin-top: 600px;
+    font-weight: bolder;
+    font-size: 24px;
+    opacity: 0.5;
+}
+.button{
+    background-color: #0e0e0f; 
+    color: white;
+    width: 187px;
+    height: 57px;   
+    margin-top: 50px; 
+    margin-left: 240px;
+    border: 2px solid white;
+    border-radius: 80px;
+    font-size: 17px;
+        transition: 2s;
+}
+.button:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-size: 20px;
+}
+.main-content-002{
+    background-color: #0e0e0f;
+    width: 100%;
+    height: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -37%;
+}
+.logo-17-img{
+    background-image: url(17\ pro\ logo.png);
+    width: 45%;
+    height: 158px;
+    background-repeat: no-repeat;
+
+}
+.pro17{
+       color: white;
+    margin-top: 500px;
+    font-weight: bolder;
+    font-size: 24px;
+    opacity: 0.5;
+    margin-top: 30%;
+}
+.order-starting{
+    color: #86868b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-top: 16px;
+}
+.Available{
+     color: #86868b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    /* margin-top: 23px; */
+    /* padding-left: 1px; */
+}
+.button-main{
+    display: flex;
+}
+.button-main1{
+    margin-left: 23.5%;
+}
+.button-main2{
+    margin-left: 51%;
+    margin-top: -12.5%;
+    
+}
+.button1{
+     background-color: #0e0e0f; 
+    color: white;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid white;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 25%; */
+}
+.button2{
+     background-color: #0e0e0f; 
+    color: white;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid white;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 50%; */
+}
+.button1:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.button2:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.main-content-003{
+    background-color: #0e0e0f;
+    height: 720px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iphone-17-img{
+    background-image: url(iphone\ 17.png);
+    width: 1130px;
+    height: 510px;
+    margin-top: 15.5%;
+    
+}
+.main-content-004{
+    background-color: rgba(245, 245, 245, 0.082);
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iphone-air-logo{
+    /* background-image: url(iphone\ air.png); */
+    width: 50%;
+    height: 52px;
+    background-repeat: no-repeat;
+    margin-top: -30%;
+    /* margin-right: -5%; */
+    /* padding-right: 20%; */
+}
+.iphone-air-logo>img{
+    margin-left: 25%;
+}
+.ipone-air-h2-004{
+     color: black;
+    margin-top: 600px;
+    font-weight: bolder;
+    font-size: 24px;
+    opacity: 0.6.5;
+    margin-top: 3.5%;
+}
+.button-air-main{
+    display: flex;
+}
+.button-air-main1{
+    margin-left: 26%;
+}
+.button-air-main2{
+    margin-left: 50.5%;
+    margin-top: -11%;
+    
+}
+.button-air-1{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 25%; */
+}
+.button-air-2{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 20%; */
+    /* margin-top: -200%; */
+}
+.button-air-1:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.button-air-2:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.section-005{
+    background-color: white;
+    height: 750px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.phone-display{
+    width: 100%;
+    height: 700px;
+    margin-left: 13%;
+}
+.section-006{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.rgb-type{
+    /* background-image: url(rgb-17.jpg); */
+    width: 50%;
+    height: 50px;
+    background-repeat: no-repeat;
+    margin-top: 15%;
+    margin-left: 27%;
+
+}
+.rgb-type>img{
+    margin-left: 20%;
+}
+.iphone-17-h2{
+     color: black;
+    margin-top: 600px;
+    font-weight: bolder;
+    font-size: 24px;
+    opacity: 0.6.5;
+    margin-top: 0%;
+}
+.order-17-starting{
+    color: #86868b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-top: 16px;
+    margin-left: -40px;
+}
+.Available-17{
+     color: #86868b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-left: -40px;
+    /* padding-left: -10px; */
+}
+.button-17-main{
+    display: flex;
+}
+.button-17-main1{
+    margin-left: 21%;
+}
+.button-17-main2{
+    margin-left: 45.5%;
+    margin-top: -11%;
+    
+}
+.button-17-1{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 25%; */
+}
+.button-17-2{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 20%; */
+    /* margin-top: -200%; */
+}
+.button-17-1:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.button-17-2:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.multiple-iphone-img{
+    width: 870px;
+    height: 540px;
+    margin-top: 27.5%;
+    margin-left: 18%;
+}
+.main-content-007{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10%;
+}
+.airpods-h2-heading{
+    color: black;
+    opacity: 0.9;
+    font-size: 66px;
+    margin-top: 17%;
+    margin-left: 15%;
+    margin-bottom: 4%;
+}
+.paragrafh{
+         color: black;
+    margin-top: 600px;
+    font-weight: bolder;
+    font-size: 24px;
+    opacity: 0.6.5;
+    margin-top: 0%;
+}
+.order-airpods-starting{
+    color: #86868b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-top: 16px;
+    margin-left: -100px;
+}
+.button-airpods-main{
+    display: flex;
+}
+.button-airpods-main1{
+    margin-left: 22%;
+    margin-bottom: 0.5%;
+}
+.button-airpods-main2{
+    margin-left: 45%;
+    margin-top: -11%;
+    
+}
+.button-airpods-1{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 25%; */
+    /* margin-top: -2%; */
+}
+.button-airpods-2{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 20%; */
+    /* margin-top: -200%; */
+}
+.button-airpods-1:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.button-airpods-2:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.airpods-img{
+    width: 100%;
+    height: 450px;
+    margin-top: 20%;
+    margin-left: -3%;
+}
+.main-content-008{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10%;
+}
+.watch-h2{
+    color: black;
+    opacity: 0.9;
+    font-size: 60px;
+    margin-top: 17%;
+    margin-left: 27%;
+    margin-bottom: 2%;
+}
+.watch-paragrafh{
+         color: black;
+    margin-top: 600px;
+    font-weight: bolder;
+    font-size: 24px;
+    opacity: 0.6.5;
+    margin-top: -0%;
+}
+.button-watch-main{
+    display: flex;
+}
+.button-watch-main1{
+    margin-left: 33%;
+    margin-bottom: 0.5%;
+}
+.button-watch-main2{
+    margin-left: 47%;
+    margin-top: -6.8%;
+    
+}
+.button-watch-1{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 25%; */
+    /* margin-top: -2%; */
+}
+.button-watch-2{
+     background-color: white; 
+    color: #0e0e0f;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid black;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 20%; */
+    /* margin-top: -200%; */
+}
+.button-watch-1:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.button-watch-2:hover{
+    background-color: #0e0e0f;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.watch-img{
+    width: 900px;
+    height: 550px;
+    margin-left: -7%;
+    margin-top: 8%;
+}
+.section-009{
+    background-color: black;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.watch-h3{
+    color: white;
+    opacity: 0.9;
+    font-size: 60px;
+    margin-top: 10%;
+    margin-left: 36%;
+    margin-bottom: 2%;
+}
+
+.watch-ultra-3{
+     color: white;
+    opacity: 0.5;
+    font-size: 24px;
+    margin-top: 3%;
+    margin-left: 12%;
+    margin-bottom: 2%;
+}
+.order-watch3-starting{
+    color: #86868b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-top: 16px;
+    margin-left: 7%;
+}
+.button-watch3-main{
+    display: flex;
+}
+.button-watch3-main1{
+    margin-left: 41%;
+    margin-bottom: 0.5%;
+}
+.button-watch3-main2{
+    margin-left: 54%;
+    margin-top: -6.2%;
+    
+}
+.button-watch3-1{
+     background-color: black; 
+    color: white;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid white;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 25%; */
+    /* margin-top: -2%; */
+}
+.button-watch3-2{
+     background-color: black; 
+    color: white;
+    width: 155px;
+    height: 57px;   
+    margin-top: 20px; 
+    border: 1px solid white;
+    border-radius: 80px;
+    font-size: 17px;
+    cursor: pointer;
+    /* margin-left: 20%; */
+    /* margin-top: -200%; */
+}
+.button-watch3-1:hover{
+    background-color: white;
+    color: #0e0e0f;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.button-watch3-2:hover{
+    background-color: white;
+    color: #0e0e0f;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.watch3-img{
+    width: 900px;
+    height: 660px;
+    margin-left: 20%;
+    /* margin-top: 10%; */
+}
+.main-content-010{
+    background-color: black;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ol>li{
+    color: white;
+    opacity: 0.8;
+    margin-bottom: 2%;
+}
+.foot-para{
+    color: white;
+    opacity: 0.8;
+    margin-bottom: 2%;
+    /* display: inline; */
+}
+.foot-opt-last{
+    border-top: 0.5px solid white;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    display: block;
+}
+ul>p{
+    color: white;
+      font-size: 19px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+ul>a{
+    color: #dddddd;
+    display: block;
+     font-size: 0.85rem;
+    margin-top: 10px;
+    cursor: pointer;
+}
